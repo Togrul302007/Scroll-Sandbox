@@ -1,0 +1,6 @@
+{
+  "name": "Scroll Physics Sandbox",
+  "description": "An interactive, high-performance sandbox demonstrating real-time scroll velocity calculations, gravity-effect physics animations, inertia simulation, and spring collisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
